@@ -1,0 +1,22 @@
+{
+  "cbltc": {
+    "name": "Coinbase Wrapped LTC", "symbol": "cbLTC", "decimals": 8,
+    "contract": "0xcb17C9Db87B595717C857a08468793f5bAb6445F",
+    "minClaim": "0.002", "maxClaim": "0.005"
+  },
+  "cbada": {
+    "name": "Coinbase Wrapped ADA", "symbol": "cbADA", "decimals": 6,
+    "contract": "0xcbADA732173e39521CDBE8bf59a6Dc85A9fc7b8c",
+    "minClaim": "0.6", "maxClaim": "1.5"
+  },
+  "cbxrp": {
+    "name": "Coinbase Wrapped XRP", "symbol": "cbXRP", "decimals": 6,
+    "contract": "0xcb585250f852C6c6bf90434AB21A00f02833a4af",
+    "minClaim": "0.1", "maxClaim": "0.25"
+  },
+  "cbdoge": {
+    "name": "Coinbase Wrapped DOGE", "symbol": "cbDOGE", "decimals": 8,
+    "contract": "0xcbD06E5A2B0C65597161de254AA074E489dEb510",
+    "minClaim": "1.6", "maxClaim": "4"
+  }
+}
