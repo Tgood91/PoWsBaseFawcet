@@ -9,6 +9,8 @@ and a small startup script.
 | Base Sepolia faucet | testnet ETH (no value) | Base Sepolia, 84532 | `main` | https://base-sepolia-pow-faucet.onrender.com |
 | Runes faucet | **Runes**, an ERC-20 token | Base mainnet, 8453 | `runes` | https://runes-pow-faucet.onrender.com |
 
+Faucets for Coinbase wrapped LTC, ADA, XRP and DOGE are in [`wrapped/`](wrapped/README.md). They are not funded or deployed yet.
+
 Visitors enter an address, solve a captcha, and mine in their browser for a while, then claim. The mining
 does not create anything: it only makes mass requests slow and costly. The faucet wallet is funded by hand.
 
